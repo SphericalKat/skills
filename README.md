@@ -14,6 +14,7 @@ npx skills add SphericalKat/skills --skill deslop   # install one skill
 | Skill | Description |
 | --- | --- |
 | [deslop](skills/deslop/SKILL.md) | Simplify a completed workpackage without changing its intended behavior. |
+| [rex-claude](skills/rex-claude/SKILL.md) | Launch Claude Code in a new Rex pane to implement issues or tasks. |
 
 ## Credits
 
